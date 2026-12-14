@@ -1,0 +1,15 @@
+# main.dist export-ignore
+# main.dist/** export-ignore
+# .github/** export-ignore
+# .gitignore export-ignore
+# .gitattributes export-ignore
+# build.ps1 export-ignore
+# codesign.cer export-ignore
+# setup.nsi export-ignore
+
+
+# 모두 제외하고
+* export-ignore
+
+# 리드미만 - 로 해제함
+/README.md -export-ignore
